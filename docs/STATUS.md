@@ -1,6 +1,6 @@
 # Project status — where we are
 
-_Last updated: 2026-10-28 · current release: `?v=68`_
+_Last updated: 2026-11-01 · current release: `?v=69`_
 
 A quick "pick up here" note so any new session (or teammate) is instantly in the
 picture. Full detail lives in the other `docs/` files and the git history.
@@ -30,12 +30,19 @@ Every guide flow: **before-you-start = the *#06#/EID capability check** →
 **remove-old-esim** (delete an old eSIM first) → install steps → done.
 
 ## Compatibility DB (content/models/catalog.json)
-246 models, `lastVerifiedDate` shown in the faint page footer (currently
-2026-09-21). Verdicts `yes`/`region`/`no` + per-model `noteKeys`; ambiguous
+250 models, `lastVerifiedDate` shown in the faint page footer (currently
+2026-11-01). Verdicts `yes`/`region`/`no` + per-model `noteKeys`; ambiguous
 same-name variants carry a `code` + `aliases` (e.g. Redmi Note 13 Pro **5G**
 `2312DRA50G` = supported vs **4G** `23117RA68G` = not). Search is
 typo/spacing-tolerant and matches model codes; no match → a "probably not
-supported, verify with *#06#" card.
+supported, verify with *#06#" card. **Hardware model codes** (`Build.MODEL` /
+Settings → About → Model number, e.g. `SM-S921B`, `GC3VE`, `2211133G`) are
+carried in `aliases` so a customer can paste the code instead of the name —
+seeded for the common Samsung/Pixel/Xiaomi families (`aliases` is the search
+key; codes from manufacturer sources + KHwang9883/MobileModels). This is our
+own, offline lookup — we deliberately do **not** call Airalo's compatibility
+API (no key exposed, nothing for Airalo to notice; our `*#06#`/EID check is
+device-truthful and carrier-lock aware, both of which that API is not).
 
 ## Troubleshooter (content/structure/troubleshoot.json)
 intro → **installed?** → No → **esim-check (*#06#/EID)** → no EID → "phone
@@ -44,6 +51,17 @@ doesn't support eSIM"; EID yes → **delete-old** → still failing → support.
 roaming → apn → network → restart → support.
 
 ## Recent work (newest first)
+- Model-code lookup (2026-11-01, `?v=69`): customers can now paste their
+  hardware model code (Settings → About phone → Model number) instead of the
+  marketing name. **Phase 1 (data):** added 181 verified codes to `aliases`
+  across 77 common Samsung (S22–S26 era + A/Z families), Pixel (7–11) and
+  Xiaomi/Redmi/POCO models; `catalog.json` `lastVerifiedDate` → 2026-11-01,
+  MobileModels added to `sources`. **Phase 2 (UI):** a search hint telling
+  users they can enter the code + where to find it, and a neutral carrier-lock
+  caveat on every positive verdict (`ui.os.search.hint`, `ui.compat.carrier-lock`,
+  4 langs). No Airalo dependency — our own list + `*#06#`/EID. Verified: code
+  search resolves each code to the right model, flow-audit hu+sr = 0, live check.
+  Deliberately deferred: replicating this inside the telemeteor-support project.
 - Freshness + copy fix (2026-10-28): re-verified for **iOS 27.2** (no eSIM-install
   changes — Siri/Messages/FaceTime only; iPhone Handoff note from iOS 27 still
   stands); catalog `lastVerifiedDate` → 2026-10-28, added **Honor Magic8 Pro /

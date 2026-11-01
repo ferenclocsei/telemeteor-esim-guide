@@ -1,12 +1,13 @@
 {
   "schemaVersion": 3,
-  "lastVerifiedDate": "2026-10-28",
+  "lastVerifiedDate": "2026-11-01",
   "sources": [
     "https://www.airalo.com/help/about-airalo/NFHQSUXFCZOM/what-devices-support-esim/D2N6OZSVVM9W",
     "https://esim.holafly.com/how-to/esim-phones/",
     "https://support.apple.com/en-us/109505",
     "https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/",
-    "https://support.google.com/pixelphone/answer/9449293"
+    "https://support.google.com/pixelphone/answer/9449293",
+    "https://github.com/KHwang9883/MobileModels"
   ],
   "statusValues": [
     "yes",
@@ -313,7 +314,11 @@
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S948B",
+        "SM-S948B/DS"
+      ]
     },
     {
       "model": "Galaxy S26+",
@@ -341,112 +346,176 @@
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S731B",
+        "SM-S731B/DS"
+      ]
     },
     {
       "model": "Galaxy S25 Ultra",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S938B",
+        "SM-S938B/DS"
+      ]
     },
     {
       "model": "Galaxy S25+",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S936B",
+        "SM-S936B/DS"
+      ]
     },
     {
       "model": "Galaxy S25",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S931B",
+        "SM-S931B/DS"
+      ]
     },
     {
       "model": "Galaxy S25 Edge",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S937B",
+        "SM-S937B/DS"
+      ]
     },
     {
       "model": "Galaxy S24 Ultra",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S928B",
+        "SM-S928B/DS"
+      ]
     },
     {
       "model": "Galaxy S24+",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S926B",
+        "SM-S926B/DS"
+      ]
     },
     {
       "model": "Galaxy S24",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S921B",
+        "SM-S921B/DS"
+      ]
     },
     {
       "model": "Galaxy S24 FE",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S721B",
+        "SM-S721B/DS"
+      ]
     },
     {
       "model": "Galaxy S23 Ultra",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S918B",
+        "SM-S918B/DS"
+      ]
     },
     {
       "model": "Galaxy S23+",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S916B",
+        "SM-S916B/DS"
+      ]
     },
     {
       "model": "Galaxy S23",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S911B",
+        "SM-S911B/DS"
+      ]
     },
     {
       "model": "Galaxy S23 FE",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S711B",
+        "SM-S711B/DS"
+      ]
     },
     {
       "model": "Galaxy S22 Ultra",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S908B",
+        "SM-S908B/DS"
+      ]
     },
     {
       "model": "Galaxy S22+",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S906B",
+        "SM-S906B/DS"
+      ]
     },
     {
       "model": "Galaxy S22",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S901B",
+        "SM-S901B/DS"
+      ]
     },
     {
       "model": "Galaxy Z Fold8 Ultra",
@@ -474,112 +543,176 @@
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-F966B",
+        "SM-F966B/DS"
+      ]
     },
     {
       "model": "Galaxy Z Flip7",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-F766B",
+        "SM-F766B/DS"
+      ]
     },
     {
       "model": "Galaxy Z Fold6",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-F956B",
+        "SM-F956B/DS"
+      ]
     },
     {
       "model": "Galaxy Z Fold5",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-F946B",
+        "SM-F946B/DS"
+      ]
     },
     {
       "model": "Galaxy Z Fold4",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-F936B",
+        "SM-F936B/DS"
+      ]
     },
     {
       "model": "Galaxy Z Fold3",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-F926B",
+        "SM-F926B/DS"
+      ]
     },
     {
       "model": "Galaxy Z Flip6",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-F741B",
+        "SM-F741B/DS"
+      ]
     },
     {
       "model": "Galaxy Z Flip5",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-F731B",
+        "SM-F731B/DS"
+      ]
     },
     {
       "model": "Galaxy Z Flip4",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-F721B",
+        "SM-F721B/DS"
+      ]
     },
     {
       "model": "Galaxy Z Flip3",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-F711B",
+        "SM-F711B/DS"
+      ]
     },
     {
       "model": "Galaxy A56",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-A566B",
+        "SM-A566B/DS"
+      ]
     },
     {
       "model": "Galaxy A55 5G",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-A556B",
+        "SM-A556B/DS"
+      ]
     },
     {
       "model": "Galaxy A54 5G",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-A546B",
+        "SM-A546B/DS"
+      ]
     },
     {
       "model": "Galaxy A36",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-A366B",
+        "SM-A366B/DS"
+      ]
     },
     {
       "model": "Galaxy A35 5G",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-A356B",
+        "SM-A356B/DS"
+      ]
     },
     {
       "model": "Galaxy A23 5G",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-A236B",
+        "SM-A236B/DS"
+      ]
     },
     {
       "model": "Galaxy XCover7 Pro",
@@ -655,109 +788,198 @@
       "model": "Pixel 11 Pro XL",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "GBC0H",
+        "G4HCD"
+      ]
     },
     {
       "model": "Pixel 11 Pro",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "G7SWN",
+        "GM45K"
+      ]
     },
     {
       "model": "Pixel 11",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "GPQQ7",
+        "GUJ0N"
+      ]
     },
     {
       "model": "Pixel 10 Pro XL",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "GUL82",
+        "G45RY",
+        "GYPW4"
+      ]
     },
     {
       "model": "Pixel 10 Pro",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "G4QUR",
+        "GEHN3",
+        "GN4F5"
+      ]
     },
     {
       "model": "Pixel 10",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "GLBW0",
+        "GK2MP",
+        "GL066"
+      ]
     },
     {
       "model": "Pixel 10a",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "GE1GQ",
+        "G4H7L",
+        "GV0BP"
+      ]
     },
     {
       "model": "Pixel 9 Pro Fold",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "GGH2X",
+        "GC15S"
+      ]
     },
     {
       "model": "Pixel 9 Pro XL",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "GGX8B",
+        "GZC4K",
+        "GQ57S"
+      ]
     },
     {
       "model": "Pixel 9 Pro",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "GR83Y",
+        "GEC77",
+        "GWVK6"
+      ]
     },
     {
       "model": "Pixel 9",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "G2YBB",
+        "GUR25",
+        "G1B60"
+      ]
     },
     {
       "model": "Pixel 9a",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "GXQ96",
+        "GTF7P",
+        "G3Y12"
+      ]
     },
     {
       "model": "Pixel 8 Pro",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "G1MNW",
+        "GC3VE",
+        "GE9DP"
+      ]
     },
     {
       "model": "Pixel 8",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "GKWS6",
+        "G9BQD",
+        "GPJ41",
+        "GZPFO"
+      ]
     },
     {
       "model": "Pixel 8a",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "G8HNN",
+        "GKV4X",
+        "G6GPR",
+        "G576D"
+      ]
     },
     {
       "model": "Pixel 7 Pro",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "GE2AE",
+        "GP4BC",
+        "GFE4J"
+      ]
     },
     {
       "model": "Pixel 7",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "GQML3",
+        "GVU6C",
+        "G03Z5"
+      ]
     },
     {
       "model": "Pixel 7a",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "G0DZQ",
+        "GWKK3",
+        "GHL1X",
+        "G82U8"
+      ]
     },
     {
       "model": "Pixel 6 Pro",
@@ -817,7 +1039,11 @@
       "model": "Pixel Fold",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "G9FPL",
+        "G0B96"
+      ]
     },
     {
       "model": "Pixel 3 XL",
@@ -1086,6 +1312,12 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "25019PNF3C",
+        "25010PN30C",
+        "25010PN30G",
+        "25010PN30I"
       ]
     },
     {
@@ -1096,6 +1328,11 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "24129PN74C",
+        "24129PN74G",
+        "24129PN74I"
       ]
     },
     {
@@ -1106,6 +1343,10 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "2506BPN68G",
+        "2506BPN68R"
       ]
     },
     {
@@ -1116,6 +1357,9 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "25069PTEBG"
       ]
     },
     {
@@ -1126,6 +1370,10 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "23116PN5BC",
+        "2311BPN23C"
       ]
     },
     {
@@ -1136,6 +1384,10 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "23127PN0CC",
+        "23127PN0CG"
       ]
     },
     {
@@ -1146,6 +1398,10 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "2407FPN8EG",
+        "2407FPN8ER"
       ]
     },
     {
@@ -1156,6 +1412,10 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "2406APNFAG",
+        "XIG07"
       ]
     },
     {
@@ -1166,6 +1426,10 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "2210132C",
+        "2210132G"
       ]
     },
     {
@@ -1176,6 +1440,10 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "2211133C",
+        "2211133G"
       ]
     },
     {
@@ -1186,6 +1454,10 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "23078PND5G",
+        "23088PND5R"
       ]
     },
     {
@@ -1196,6 +1468,10 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "2306EPN60G",
+        "2306EPN60R"
       ]
     },
     {
@@ -1205,6 +1481,9 @@
       "esim": "no",
       "noteKeys": [
         "xiaomi-lite"
+      ],
+      "aliases": [
+        "2210129SG"
       ]
     },
     {
@@ -1215,6 +1494,11 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "22081212UG",
+        "22081212R",
+        "22200414R"
       ]
     },
     {
@@ -1225,6 +1509,10 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "24095PCADG",
+        "24095PCADI"
       ]
     },
     {
@@ -1235,6 +1523,9 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "2510DPC44G"
       ]
     },
     {
@@ -1245,6 +1536,11 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "24115RA8EC",
+        "24115RA8EG",
+        "24115RA8EI"
       ]
     },
     {
@@ -1255,6 +1551,12 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "24090RA29C",
+        "24116RACCG",
+        "24090RA29G",
+        "24090RA29I"
       ]
     },
     {
@@ -1266,6 +1568,11 @@
         "china",
         "xiaomi-storage",
         "model-code-check"
+      ],
+      "aliases": [
+        "23090RA98C",
+        "23090RA98G",
+        "23090RA98I"
       ]
     },
     {
@@ -1320,6 +1627,11 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "25113PN0EC",
+        "25113PN0EG",
+        "25113PN0EI"
       ]
     },
     {
@@ -1340,6 +1652,11 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "M531DA",
+        "2602DPT53G",
+        "2602DPT53I"
       ]
     },
     {
@@ -1350,6 +1667,11 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "M025EC",
+        "2602EPTC0G",
+        "2602EPTC0R"
       ]
     },
     {
@@ -1360,6 +1682,12 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "25080RABDC",
+        "25100RA69G",
+        "25080RABDG",
+        "25080RABDI"
       ]
     },
     {
@@ -1370,6 +1698,11 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "2510ERA8BC",
+        "2510ERA8BG",
+        "2510ERA8BI"
       ]
     },
     {
@@ -1380,6 +1713,9 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "25102PCBEG"
       ]
     },
     {

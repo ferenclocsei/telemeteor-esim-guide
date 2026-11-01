@@ -543,6 +543,13 @@ svg {
   margin-top: var(--space-2);
 }
 
+.model-search__hint {
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+  margin: var(--space-2) 0 0;
+}
+
 /* ---------- Guide / phone panel ---------- */
 
 .guide-panel {
@@ -1097,6 +1104,14 @@ svg {
   border-radius: var(--radius-control);
   padding: var(--space-3) var(--space-4);
   max-width: 46ch;
+}
+
+/* Carrier-lock caveat: a neutral caution (not the amber warning) so it reads
+   calmly under a positive "yes/region" verdict. */
+.compat-card__note--lock {
+  color: var(--color-text-muted);
+  background: transparent;
+  border: 1px solid var(--color-border);
 }
 
 .compat-card__disclaimer {

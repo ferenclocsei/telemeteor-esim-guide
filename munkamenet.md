@@ -7,6 +7,65 @@
 
 ---
 
+## 2026-11-01
+
+### Feladat: saját modellkód-kereső (Airalo-végpont kiváltása)
+Feri kérte, hogy az Airalo „device compatibility" funkció fusson nálunk is,
+**Airalo-kulcs nélkül, úgy hogy Airalo ne is „sejtse meg"**. Döntés (Ferivel):
+**semmilyen Airalo-hívás** — 100% saját lista. A NAS-on lévő partner-kulcs erre
+nem alkalmas (Feri jelezte). Itt, az eSIM guide-ban kezdtük.
+
+### Elvégzett
+- **[LEZÁRVA] 1. fázis – adat:** a kereső `aliases`-mezője már illesztette a
+  kódokat (`js/model-catalog.js`), csak a lefedettség hiányzott (250-ből 3-nál
+  volt kód). **+181 ellenőrzött gyári modellkód** (`Build.MODEL` / Beállítások →
+  A telefonról → Modellszám) **77 modellhez**: Samsung (S22–S26 korszak „B"/`/DS`
+  + A- és Z-család), Pixel 7–11, Xiaomi/Redmi/POCO. Forrás: gyártói/FCC/iFixit +
+  KHwang9883/MobileModels (felvéve a `catalog.json` `sources`-ba). iPhone
+  érintetlen (XS/XR+ = eSIM, a kód Beállításokban úgysem látszik).
+- **[LEZÁRVA] 2. fázis – felület:** (a) kereső-tipp a modellkódról és hol
+  található (`ui.os.search.hint`, 4 nyelv; `index.html` + `.model-search__hint`);
+  (b) **szolgáltatói-zár figyelmeztetés** minden pozitív verdikten
+  (`ui.compat.carrier-lock`, 4 nyelv; `compat.js` status≠no; semleges
+  `.compat-card__note--lock` stílus, nem a borostyán warning). Airalo ezt nem nézi.
+- `catalog.json` `lastVerifiedDate` → 2026-11-01; `?v=68` → **`?v=69`**.
+
+### Módosított / létrehozott fájlok
+- `content/models/catalog.json` (+181 alias 77 soron, dátum, forrás)
+- `content/strings/{hu,en,sr,hr}.json` (+`os.search.hint`, +`compat.carrier-lock`)
+- `index.html` (tipp-sor + `?v=69`), `css/main.css` (2 stílus), `js/compat.js` (zár-sor)
+- `docs/STATUS.md` (DB-szekció + recent-work)
+
+### Ellenőrzések és eredmény
+- **Modellkód-keresés** (JS `search()` reprodukálva + élő app): minden tesztkód a
+  helyes modellre visz, 1 találat/kód (pl. `SM-S921B/DS`→Galaxy S24, `GC3VE`→Pixel
+  8 Pro, `2211133G`→Xiaomi 13, `2210129SG`→Xiaomi 13 Lite). ✔
+- **Élő app (localhost):** kód → verdikt → a semleges zár-sor megjelenik a pozitív
+  kártyán; a tipp látszik, helyes szöveggel. ✔ (képernyőképpel)
+- **flow-audit** hu + sr: **0 probléma** ✔
+- **JSON round-trip** (catalog + 4 string): csak a szándékolt sorok változtak;
+  250 modell, nincs duplikátum, 4-nyelv paritás OK. ✔
+
+### Nem vettem fel (ellenőrizhetőség hiánya)
+- Samsung **S26 / S26+** és **S26 FE** kódja (a minta 942/947 ütközik a történeti
+  941/946 mintával → bizonytalan; csak **S26 Ultra = SM-S948B** ment be). Z Fold8/
+  Flip8, XCover7 Pro, valamint a régebbi **S21/S20/Note20** (eltérő „SM-G" prefix)
+  → következő adagban, ellenőrzés után. A név szerinti keresés ezekre is működik.
+
+### Nyitott / következő
+- **Support-projekt integráció** (Feri eredeti kérése, most tudatosan elnapolva):
+  ugyanez a kezelői felületen (`telemeteor-support`, `keszulek.py`/`keszulekek.json`),
+  közös adatból. Külön chatben / külön kérésre.
+- A kódlefedettség bővítése valós ügyfél-modellkódokból (a supportból visszacsatolva).
+- Deploy: push → Pages build → élő ellenőrzés (ebben a bejegyzésben a push/Pages a
+  commit után történik).
+
+### Következő munkamenet – javasolt első lépés
+`kezdes.md` + ez a bejegyzés beolvasása. Új modellkód-adagnál: `catalog.json`
+`aliases` bővítése ellenőrzött forrásból → keresés-ellenőrzés → flow-audit → push.
+
+---
+
 ## 2026-10-28
 
 ### Elvégzett feladatok / hibajavítások

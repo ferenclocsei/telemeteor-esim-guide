@@ -97,6 +97,16 @@ const Compat = (() => {
       cardEl.appendChild(note);
     });
 
+    // Carrier lock is independent of eSIM capability: an eSIM-capable but
+    // carrier-locked phone can still refuse our eSIM. Airalo's check ignores
+    // this; we surface it on any positive verdict.
+    if (status !== "no") {
+      const lock = document.createElement("p");
+      lock.className = "compat-card__note compat-card__note--lock";
+      lock.textContent = I18n.t("ui.compat.carrier-lock");
+      cardEl.appendChild(lock);
+    }
+
     const actions = document.createElement("div");
     actions.className = "ts-card__actions";
 
