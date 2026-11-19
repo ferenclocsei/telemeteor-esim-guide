@@ -7,6 +7,45 @@
 
 ---
 
+## 2026-11-19
+
+### Feladat: modellkód-lefedettség – 2. adag (Samsung hiányok)
+A 2026-11-01-i 1. adag „következő lépés 2" tétele: a kimaradt Samsung sorok kódja.
+
+### Elvégzett
+- **[LEZÁRVA] +38 ellenőrzött Samsung kód / 14 modell** (`catalog.json` `aliases`,
+  mind base + `/DS`): **S26** `SM-S942B`, **S26+** `SM-S947B`; **Z Fold8** `SM-F971B`,
+  **Z Fold8 Ultra** `SM-F976B`, **Z Flip8** `SM-F776B`; **S21/S21+/S21 Ultra**
+  `SM-G991B/G996B/G998B`; **S20/S20+/S20 Ultra** `SM-G981B`+`G980F` / `G986B`+`G985F`
+  / `G988B`; **S20 FE** `G781B`+`G780F`; **Note 20 / Note 20 Ultra** `N981B`+`N980F`
+  / `N986B`+`N985F`. `lastVerifiedDate` → 2026-11-19.
+- Forrás: GSMArena / iFixit / GSMchoice / **DeviceAtlas** (a Fold8 vs Fold8 Ultra
+  ütközést a DeviceAtlas + GSMchoice döntötte el: F971B = Fold8, F976B = Fold8 Ultra).
+- **Tiszta adat:** nincs JS/CSS/HTML; `?v` marad `69` (a `catalog.json` no-cache).
+
+### Nem vettem fel (ellenőrizhetőség hiánya)
+- **Galaxy S26 FE** (valószínűleg még nincs piacon → nincs megbízható kód) és
+  **Galaxy XCover7 Pro** (rugged, niche, nincs megerősített kód). A név szerinti
+  keresés rájuk is működik.
+
+### Ellenőrzések és eredmény
+- **Keresés** (JS `search()` reprodukálva): mind a 12 tesztkód a helyes modellre
+  visz, 1 találat/kód; Fold8 vs Fold8 Ultra jól szétválik. ✔
+- **Valós app:** `SM-F976B/DS` → „Samsung Galaxy Z Fold8 Ultra" (1 találat). ✔
+- **JSON round-trip** tiszta (csak dátum + a szándékolt `aliases`), 250 modell,
+  nincs duplikátum. ✔ flow-audit nem érintett (nincs steps/strings változás).
+
+### Nyitott / következő
+- **Egyéb márkák kódjai** (Motorola, OnePlus, Oppo, Honor, Nothing, Sony, Asus,
+  Vivo, Realme stb.) — jelenleg csak név szerinti keresés; külön adagban felvehető.
+- **Support-projekt integráció** (`telemeteor-support`) — továbbra is elnapolva.
+
+### Következő munkamenet – javasolt első lépés
+`kezdes.md` + ez a bejegyzés. Új kód-adagnál: ellenőrzött forrás → `aliases` →
+keresés-ellenőrzés → (tiszta adat esetén nincs `?v`) → push → Pages → élő.
+
+---
+
 ## 2026-11-01
 
 ### Feladat: saját modellkód-kereső (Airalo-végpont kiváltása)

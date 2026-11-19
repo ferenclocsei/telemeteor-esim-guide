@@ -1,6 +1,6 @@
 # Project status — where we are
 
-_Last updated: 2026-11-01 · current release: `?v=69`_
+_Last updated: 2026-11-19 · current release: `?v=69`_
 
 A quick "pick up here" note so any new session (or teammate) is instantly in the
 picture. Full detail lives in the other `docs/` files and the git history.
@@ -31,7 +31,7 @@ Every guide flow: **before-you-start = the *#06#/EID capability check** →
 
 ## Compatibility DB (content/models/catalog.json)
 250 models, `lastVerifiedDate` shown in the faint page footer (currently
-2026-11-01). Verdicts `yes`/`region`/`no` + per-model `noteKeys`; ambiguous
+2026-11-19). Verdicts `yes`/`region`/`no` + per-model `noteKeys`; ambiguous
 same-name variants carry a `code` + `aliases` (e.g. Redmi Note 13 Pro **5G**
 `2312DRA50G` = supported vs **4G** `23117RA68G` = not). Search is
 typo/spacing-tolerant and matches model codes; no match → a "probably not
@@ -51,6 +51,14 @@ doesn't support eSIM"; EID yes → **delete-old** → still failing → support.
 roaming → apn → network → restart → support.
 
 ## Recent work (newest first)
+- Model codes batch 2 (2026-11-19, data-only): filled the remaining common
+  Samsung gaps — 38 verified codes across 14 models: Galaxy S26 (`SM-S942B`) /
+  S26+ (`SM-S947B`); Z Fold8 (`SM-F971B`), Z Fold8 Ultra (`SM-F976B`), Z Flip8
+  (`SM-F776B`); the S21 family (`SM-G99xB`); and the S20 / S20 FE / Note 20
+  families (5G `B` + 4G `F` intl variants). `lastVerifiedDate` → 2026-11-19; no
+  `?v` bump (catalog is no-cache). Deferred still: S26 FE (likely not released
+  yet) + XCover7 Pro (no verified code); other brands (Motorola/OnePlus/Oppo/
+  Honor/Nothing…) have no codes yet — name search still works for all of them.
 - Model-code lookup (2026-11-01, `?v=69`): customers can now paste their
   hardware model code (Settings → About phone → Model number) instead of the
   marketing name. **Phase 1 (data):** added 181 verified codes to `aliases`

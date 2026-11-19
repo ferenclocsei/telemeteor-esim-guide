@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastVerifiedDate": "2026-11-01",
+  "lastVerifiedDate": "2026-11-19",
   "sources": [
     "https://www.airalo.com/help/about-airalo/NFHQSUXFCZOM/what-devices-support-esim/D2N6OZSVVM9W",
     "https://esim.holafly.com/how-to/esim-phones/",
@@ -325,14 +325,22 @@
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S947B",
+        "SM-S947B/DS"
+      ]
     },
     {
       "model": "Galaxy S26",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S942B",
+        "SM-S942B/DS"
+      ]
     },
     {
       "model": "Galaxy S26 FE",
@@ -522,21 +530,33 @@
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-F976B",
+        "SM-F976B/DS"
+      ]
     },
     {
       "model": "Galaxy Z Fold8",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-F971B",
+        "SM-F971B/DS"
+      ]
     },
     {
       "model": "Galaxy Z Flip8",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-F776B",
+        "SM-F776B/DS"
+      ]
     },
     {
       "model": "Galaxy Z Fold7",
@@ -726,63 +746,109 @@
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "region",
-      "noteKey": "us-samsung"
+      "noteKey": "us-samsung",
+      "aliases": [
+        "SM-G998B",
+        "SM-G998B/DS"
+      ]
     },
     {
       "model": "Galaxy S21+",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "region",
-      "noteKey": "us-samsung"
+      "noteKey": "us-samsung",
+      "aliases": [
+        "SM-G996B",
+        "SM-G996B/DS"
+      ]
     },
     {
       "model": "Galaxy S21",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "region",
-      "noteKey": "us-samsung"
+      "noteKey": "us-samsung",
+      "aliases": [
+        "SM-G991B",
+        "SM-G991B/DS"
+      ]
     },
     {
       "model": "Galaxy S20 Ultra",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "region",
-      "noteKey": "us-samsung"
+      "noteKey": "us-samsung",
+      "aliases": [
+        "SM-G988B",
+        "SM-G988B/DS"
+      ]
     },
     {
       "model": "Galaxy S20+",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "region",
-      "noteKey": "us-samsung"
+      "noteKey": "us-samsung",
+      "aliases": [
+        "SM-G986B",
+        "SM-G986B/DS",
+        "SM-G985F",
+        "SM-G985F/DS"
+      ]
     },
     {
       "model": "Galaxy S20",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "region",
-      "noteKey": "us-samsung"
+      "noteKey": "us-samsung",
+      "aliases": [
+        "SM-G981B",
+        "SM-G981B/DS",
+        "SM-G980F",
+        "SM-G980F/DS"
+      ]
     },
     {
       "model": "Galaxy S20 FE",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "region",
-      "noteKey": "us-samsung"
+      "noteKey": "us-samsung",
+      "aliases": [
+        "SM-G781B",
+        "SM-G781B/DS",
+        "SM-G780F",
+        "SM-G780F/DS"
+      ]
     },
     {
       "model": "Galaxy Note 20 Ultra",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "region",
-      "noteKey": "us-samsung"
+      "noteKey": "us-samsung",
+      "aliases": [
+        "SM-N986B",
+        "SM-N986B/DS",
+        "SM-N985F",
+        "SM-N985F/DS"
+      ]
     },
     {
       "model": "Galaxy Note 20",
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "region",
-      "noteKey": "us-samsung"
+      "noteKey": "us-samsung",
+      "aliases": [
+        "SM-N981B",
+        "SM-N981B/DS",
+        "SM-N980F",
+        "SM-N980F/DS"
+      ]
     },
     {
       "model": "Pixel 11 Pro XL",
