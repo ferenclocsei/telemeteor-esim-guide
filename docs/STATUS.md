@@ -51,6 +51,17 @@ doesn't support eSIM"; EID yes → **delete-old** → still failing → support.
 roaming → apn → network → restart → support.
 
 ## Recent work (newest first)
+- Model codes batch 3b — Motorola (2026-11-22, data-only): 96 verified XT
+  codes across 29 Motorola models (Razr, Edge, ThinkPhone, Moto G), stored as
+  the full regional hyphen-suffix variants (e.g. `XT2507-1` = Edge 60 Pro,
+  `XT2551-2` = Razr 60 Ultra) so the exact Settings "Model number" matches;
+  China-Edition suffixes excluded. Source: ARYKTECH model-ID list, cross-checked
+  vs DeviceAtlas/GSMArena on key models. **195/250 models now carry codes**
+  (the ~37 iPhones never do). Skipped: Razr (2025) + Moto G Stylus 5G
+  (ambiguous), and Nokia/TCL/Fairphone + a few stragglers (Xiaomi 17 Ultra,
+  Oppo Find X3, Honor Magic8 Pro Air, Asus ROG 9/9 Pro, Samsung S26 FE /
+  XCover7 Pro) — not reliably verifiable to the exact EU model number yet; name
+  search still works, and we add a model's code when a real customer reports it.
 - Model codes batch 3a (2026-11-22, data-only): extended the paste-your-code
   lookup beyond Samsung/Pixel/Xiaomi — 115 verified GLOBAL codes across 72
   models: OnePlus (`CPH…`), Oppo Find/Reno (`CPH…`), Honor Magic/number

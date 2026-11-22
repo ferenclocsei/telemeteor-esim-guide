@@ -1230,14 +1230,21 @@
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2551-1"
+      ]
     },
     {
       "model": "Razr+ (2025)",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2557-2",
+        "XT2557-3"
+      ]
     },
     {
       "model": "Razr (2025)",
@@ -1251,182 +1258,323 @@
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2551-1",
+        "XT2551-2",
+        "XT2551-5",
+        "XT2551-6"
+      ]
     },
     {
       "model": "Razr 60",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2553-1",
+        "XT2553-3",
+        "XT2553-5",
+        "XT2553-9",
+        "XT2553V"
+      ]
     },
     {
       "model": "Razr 50 Ultra",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2451-1",
+        "XT2451-2",
+        "XT2451-3"
+      ]
     },
     {
       "model": "Razr 50",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2453-1",
+        "XT2453-3",
+        "XT2453-5",
+        "XT2453-7",
+        "XT2453-8",
+        "XT2453-9",
+        "XT2453V"
+      ]
     },
     {
       "model": "Razr 40 Ultra",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2321-1",
+        "XT2321-3",
+        "XT2321-5"
+      ]
     },
     {
       "model": "Razr 40",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2323-1",
+        "XT2323-2",
+        "XT2323-4",
+        "XT2323-5",
+        "XT2323-6",
+        "XT2323-7"
+      ]
     },
     {
       "model": "Razr 2022",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2251-1"
+      ]
     },
     {
       "model": "Edge 60 Pro",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2507-1",
+        "XT2507-2",
+        "XT2507-3",
+        "XT2507-6",
+        "XT2507-7"
+      ]
     },
     {
       "model": "Edge 60",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2505-1",
+        "XT2505-2",
+        "XT2505-3"
+      ]
     },
     {
       "model": "Edge 50 Ultra",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2401-1"
+      ]
     },
     {
       "model": "Edge 50 Pro",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2403-1",
+        "XT2403-2",
+        "XT2403-4",
+        "XT2403-5",
+        "XT2403-6"
+      ]
     },
     {
       "model": "Edge 50 Fusion",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2429-1",
+        "XT2429-2",
+        "XT2429-4"
+      ]
     },
     {
       "model": "Edge 50",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2407-1",
+        "XT2407-2",
+        "XT2407-3"
+      ]
     },
     {
       "model": "Edge 40 Pro",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2301-4"
+      ]
     },
     {
       "model": "Edge 40 Neo",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2303-1",
+        "XT2303-2"
+      ]
     },
     {
       "model": "Edge (2024)",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2405-1",
+        "XT2405V"
+      ]
     },
     {
       "model": "Edge (2023)",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2305-1"
+      ]
     },
     {
       "model": "ThinkPhone",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2309-2",
+        "XT2309-3"
+      ]
     },
     {
       "model": "Moto G86",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2527-1",
+        "XT2527-2",
+        "XT2527-5",
+        "XT2527-6",
+        "XT2527-7",
+        "XT2527-8"
+      ]
     },
     {
       "model": "Moto G85",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2427-1",
+        "XT2427-2",
+        "XT2427-3"
+      ]
     },
     {
       "model": "Moto G75",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2437-1",
+        "XT2437-2",
+        "XT2437-3"
+      ]
     },
     {
       "model": "Moto G55",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2435-1",
+        "XT2435-2"
+      ]
     },
     {
       "model": "Moto G54",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2343-1",
+        "XT2343-2",
+        "XT2343-5",
+        "XT2343-6"
+      ]
     },
     {
       "model": "Moto G53",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2335-1",
+        "XT2335-2",
+        "XT2335-4",
+        "XT2335-5"
+      ]
     },
     {
       "model": "Moto G35",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2433-1",
+        "XT2433-2",
+        "XT2433-4",
+        "XT2433-5"
+      ]
     },
     {
       "model": "Moto G34",
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2363-1",
+        "XT2363-2",
+        "XT2363-3",
+        "XT2363-5",
+        "XT2363-8",
+        "XT2363-9"
+      ]
     },
     {
       "model": "Moto G Stylus 5G",
@@ -1440,7 +1588,13 @@
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2415-1",
+        "XT2415-3",
+        "XT2415-5",
+        "XT2415V"
+      ]
     },
     {
       "model": "Xiaomi 15 Ultra",

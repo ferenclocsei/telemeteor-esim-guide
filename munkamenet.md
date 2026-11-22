@@ -42,8 +42,28 @@ Ez a **3a rész** (a MobileModels globál fájljaival lefedhető márkák).
 - JSON round-trip tiszta (csak dátum + `aliases`), 250 modell, nincs duplikátum. ✔
 - Collision-guard a szkriptben (egy kód nem mehet két különböző modellre). ✔
 
+### 3b (ugyanaznap) – Motorola
+- **[LEZÁRVA] +96 ellenőrzött XT-kód / 29 Motorola modell** (Razr, Edge,
+  ThinkPhone, Moto G). A teljes régiós suffixet tároltam (pl. `XT2507-1` = Edge
+  60 Pro, `XT2551-2` = Razr 60 Ultra), mert a Beállítások a pontos variánst
+  mutatja; a „China Edition" suffixek kihagyva.
+- Forrás: **ARYKTECH** konszolidált Motorola model-ID lista, keresztellenőrizve
+  DeviceAtlas/GSMArena-val a kulcsmodelleken (XT2551, XT2507-1, XT2527, XT2453).
+- **Kihagyva:** `Razr (2025)` (nincs a forráson) és `Moto G Stylus 5G` (évszám
+  nélküli, US-only, kétértelmű).
+- Ellenőrzés: keresés 1 találat/kód (a Razr Ultra 2025 ↔ Razr 60 Ultra US/globál
+  páros szándékosan 2 találat – ugyanaz a készülék). Diff csak `aliases`. ✔
+- **Lefedettség: 195/250 modell** (a ~37 iPhone szándékosan kód nélküli).
+
+### Nem vettem fel (nem ellenőrizhető megbízhatóan az EU-kódig)
+- **Nokia (3), TCL (3), Fairphone (2)** – a keresések nem adtak megbízható
+  EU-modellszámot; nincs globál repófájl. **Szálkák:** Xiaomi 17 Ultra, Oppo
+  Find X3, Honor Magic8 Pro Air, Asus ROG 9/9 Pro, Samsung S26 FE / XCover7 Pro.
+  Mind működik név szerint; kód akkor kerül be, ha valós ügyfél jelenti (support).
+
 ### Következő
-- **3b:** Motorola + Nokia/TCL/Fairphone + szálkák webes keresésből, ellenőrizve.
+- Opcionális: a fenti szálkák kódja egyesével, ha megbízható forrás kerül elő,
+  vagy valós ügyfél-jelzésből. A support-projekt integráció továbbra is elnapolva.
 
 ---
 
