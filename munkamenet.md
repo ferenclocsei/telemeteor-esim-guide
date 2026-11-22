@@ -7,6 +7,46 @@
 
 ---
 
+## 2026-11-22
+
+### Feladat: modellkódok – 3. adag (más márkák)
+Feri választása: „1" = más márkák kódjai. 119 kód nélküli androidos modell volt.
+Ez a **3a rész** (a MobileModels globál fájljaival lefedhető márkák).
+
+### Elvégzett
+- **[LEZÁRVA] +115 ellenőrzött GLOBAL kód / 72 modell** (`catalog.json` `aliases`):
+  OnePlus (`CPH…`), Oppo Find/Reno (`CPH…`), Honor (`BVL-N49` stb.), Huawei
+  (`ANA-NX9` stb.), Sony Xperia (`XQ-xx54` + APAC `xx72`), Nothing (`A024` stb.),
+  Vivo (`V2…`), Asus Zenfone 12 Ultra, Realme (`RMX…`), régi Pixelek (6/5/4/3/2).
+- Forrás: KHwang9883/MobileModels `*_global_en` / `*_en` / `sony.md` / `nothing.md`
+  / `google.md` (a pontos fájlneveket a repó tree API-ból szedtem ki; a Samsung
+  globál fájl neve `samsung_global_en.md`, ezért 404-elt korábban a `samsung.md`).
+- **CN-only variánsok kihagyva** (EU-piac a cél). `lastVerifiedDate` → 2026-11-22.
+- Lefedettség: **166/250 modell** kap most kódot.
+
+### Döntés / finomítás
+- **Asus ROG Phone 9 / 9 Pro kihagyva:** megosztott, nem megkülönböztethető
+  `AI2501` alap, és a `_H` egykarakteres token miatt a Zenfone-kód keresése is
+  felhozta a ROG-okat. Csak a tiszta, egyedi Zenfone 12 Ultra kód (`ASUS_AI2501_H`)
+  ment be → 1 találat. ROG-ra a név szerinti keresés működik.
+
+### Nem repó-fedett (következő adag, 3b – webes keresés kell)
+- **Motorola (31)** – regionális XT-kódok szórása, saját gondos kör kell.
+- **Nokia (3), TCL (3), Fairphone (2)** – nincs globál repófájl.
+- **Szálkák:** Xiaomi 17 Ultra, Oppo Find X3 (repóban nincs), Honor Magic8 Pro Air
+  (repóban nincs), Samsung S26 FE / XCover7 Pro.
+
+### Ellenőrzések
+- Keresés (JS `search()` reprodukálva): mintakódok 1 találat/modell (CPH2581→
+  OnePlus 12, XQ-EC54→Xperia 1 VI, BKQ-N49→Honor Magic8 Pro, GLUOG→Pixel 6 Pro…). ✔
+- JSON round-trip tiszta (csak dátum + `aliases`), 250 modell, nincs duplikátum. ✔
+- Collision-guard a szkriptben (egy kód nem mehet két különböző modellre). ✔
+
+### Következő
+- **3b:** Motorola + Nokia/TCL/Fairphone + szálkák webes keresésből, ellenőrizve.
+
+---
+
 ## 2026-11-19
 
 ### Feladat: modellkód-lefedettség – 2. adag (Samsung hiányok)

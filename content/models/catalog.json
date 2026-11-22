@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastVerifiedDate": "2026-11-19",
+  "lastVerifiedDate": "2026-11-22",
   "sources": [
     "https://www.airalo.com/help/about-airalo/NFHQSUXFCZOM/what-devices-support-esim/D2N6OZSVVM9W",
     "https://esim.holafly.com/how-to/esim-phones/",
@@ -1051,55 +1051,101 @@
       "model": "Pixel 6 Pro",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "G8VOU",
+        "GLUOG",
+        "GF5KQ"
+      ]
     },
     {
       "model": "Pixel 6",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "G9S9B",
+        "GB7N6",
+        "GR1YH"
+      ]
     },
     {
       "model": "Pixel 6a",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "GB62Z",
+        "GX7AS",
+        "G1AZG",
+        "GB17L"
+      ]
     },
     {
       "model": "Pixel 5",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "GD1YQ",
+        "GTT9Q",
+        "G5NZ6"
+      ]
     },
     {
       "model": "Pixel 5a",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "G1F8F",
+        "G4S1M"
+      ]
     },
     {
       "model": "Pixel 4 XL",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "G020J",
+        "G020P",
+        "G020Q"
+      ]
     },
     {
       "model": "Pixel 4",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "G020I",
+        "G020M",
+        "G020N"
+      ]
     },
     {
       "model": "Pixel 4a",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "G025J",
+        "G025N",
+        "G025M"
+      ]
     },
     {
       "model": "Pixel 4a 5G",
       "brand": "Google",
       "osVariant": "android-pixel",
-      "esim": "yes"
+      "esim": "yes",
+      "aliases": [
+        "G025E",
+        "G6QU3",
+        "G025I",
+        "G025H"
+      ]
     },
     {
       "model": "Pixel Fold",
@@ -1116,42 +1162,68 @@
       "brand": "Google",
       "osVariant": "android-pixel",
       "esim": "region",
-      "noteKey": "pixel-old"
+      "noteKey": "pixel-old",
+      "aliases": [
+        "G013C",
+        "G013D"
+      ]
     },
     {
       "model": "Pixel 3",
       "brand": "Google",
       "osVariant": "android-pixel",
       "esim": "region",
-      "noteKey": "pixel-old"
+      "noteKey": "pixel-old",
+      "aliases": [
+        "G013A",
+        "G013B"
+      ]
     },
     {
       "model": "Pixel 3a XL",
       "brand": "Google",
       "osVariant": "android-pixel",
       "esim": "region",
-      "noteKey": "pixel-old"
+      "noteKey": "pixel-old",
+      "aliases": [
+        "G020A",
+        "G020B",
+        "G020C",
+        "G020D"
+      ]
     },
     {
       "model": "Pixel 3a",
       "brand": "Google",
       "osVariant": "android-pixel",
       "esim": "region",
-      "noteKey": "pixel-old"
+      "noteKey": "pixel-old",
+      "aliases": [
+        "G020E",
+        "G020F",
+        "G020G",
+        "G020H"
+      ]
     },
     {
       "model": "Pixel 2 XL",
       "brand": "Google",
       "osVariant": "android-pixel",
       "esim": "region",
-      "noteKey": "pixel-old"
+      "noteKey": "pixel-old",
+      "aliases": [
+        "G011C"
+      ]
     },
     {
       "model": "Pixel 2",
       "brand": "Google",
       "osVariant": "android-pixel",
       "esim": "region",
-      "noteKey": "pixel-old"
+      "noteKey": "pixel-old",
+      "aliases": [
+        "G011A"
+      ]
     },
     {
       "model": "Razr Ultra (2025)",
@@ -1789,56 +1861,80 @@
       "brand": "Oppo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2671"
+      ]
     },
     {
       "model": "Find X9 Pro",
       "brand": "Oppo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2791"
+      ]
     },
     {
       "model": "Find X9",
       "brand": "Oppo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2797"
+      ]
     },
     {
       "model": "Find X8 Pro",
       "brand": "Oppo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2659"
+      ]
     },
     {
       "model": "Find X8",
       "brand": "Oppo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2651"
+      ]
     },
     {
       "model": "Find X5 Pro",
       "brand": "Oppo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2305"
+      ]
     },
     {
       "model": "Find X5",
       "brand": "Oppo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2307"
+      ]
     },
     {
       "model": "Find X3 Pro",
       "brand": "Oppo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2173"
+      ]
     },
     {
       "model": "Find X3",
@@ -1852,175 +1948,261 @@
       "brand": "Oppo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2437"
+      ]
     },
     {
       "model": "Reno 15 Pro",
       "brand": "Oppo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2813",
+        "CPH2811"
+      ]
     },
     {
       "model": "Reno 15",
       "brand": "Oppo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2825"
+      ]
     },
     {
       "model": "Reno 14 Pro",
       "brand": "Oppo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2739"
+      ]
     },
     {
       "model": "Reno 14",
       "brand": "Oppo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2737"
+      ]
     },
     {
       "model": "OnePlus 15",
       "brand": "OnePlus",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2747"
+      ]
     },
     {
       "model": "OnePlus 13",
       "brand": "OnePlus",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2653"
+      ]
     },
     {
       "model": "OnePlus 13R",
       "brand": "OnePlus",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2645"
+      ]
     },
     {
       "model": "OnePlus 12",
       "brand": "OnePlus",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2581"
+      ]
     },
     {
       "model": "OnePlus 11",
       "brand": "OnePlus",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2449"
+      ]
     },
     {
       "model": "OnePlus Open",
       "brand": "OnePlus",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "CPH2551"
+      ]
     },
     {
       "model": "Xperia 1 VII",
       "brand": "Sony",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XQ-FS54",
+        "XQ-FS72"
+      ]
     },
     {
       "model": "Xperia 1 VI",
       "brand": "Sony",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XQ-EC54",
+        "XQ-EC72"
+      ]
     },
     {
       "model": "Xperia 1 V",
       "brand": "Sony",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XQ-DQ54",
+        "XQ-DQ72"
+      ]
     },
     {
       "model": "Xperia 1 IV",
       "brand": "Sony",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XQ-CT54",
+        "XQ-CT72"
+      ]
     },
     {
       "model": "Xperia 5 V",
       "brand": "Sony",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XQ-DE54",
+        "XQ-DE72"
+      ]
     },
     {
       "model": "Xperia 5 IV",
       "brand": "Sony",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XQ-CQ54",
+        "XQ-CQ72"
+      ]
     },
     {
       "model": "Xperia 10 VI",
       "brand": "Sony",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XQ-ES54",
+        "XQ-ES72"
+      ]
     },
     {
       "model": "Xperia 10 V",
       "brand": "Sony",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XQ-DC54",
+        "XQ-DC72"
+      ]
     },
     {
       "model": "Xperia 10 IV",
       "brand": "Sony",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XQ-CC54",
+        "XQ-CC72"
+      ]
     },
     {
       "model": "P40",
       "brand": "Huawei",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "huawei"
+      "noteKey": "huawei",
+      "aliases": [
+        "ANA-NX9"
+      ]
     },
     {
       "model": "P40 Pro",
       "brand": "Huawei",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "huawei"
+      "noteKey": "huawei",
+      "aliases": [
+        "ELS-N04",
+        "ELS-NX9"
+      ]
     },
     {
       "model": "Mate 40 Pro",
       "brand": "Huawei",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "huawei"
+      "noteKey": "huawei",
+      "aliases": [
+        "NOH-NX9"
+      ]
     },
     {
       "model": "Pura 70 Pro",
       "brand": "Huawei",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "huawei"
+      "noteKey": "huawei",
+      "aliases": [
+        "HBN-LX9"
+      ]
     },
     {
       "model": "Magic8 Pro",
       "brand": "Honor",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "BKQ-N49"
+      ]
     },
     {
       "model": "Magic8 Pro Air",
@@ -2034,147 +2216,214 @@
       "brand": "Honor",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "MTN-NX1M",
+        "MTN-NX3"
+      ]
     },
     {
       "model": "Magic7 Pro",
       "brand": "Honor",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "PTP-N49"
+      ]
     },
     {
       "model": "Magic6 Pro",
       "brand": "Honor",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "BVL-N49"
+      ]
     },
     {
       "model": "Magic5 Pro",
       "brand": "Honor",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "PGT-N19"
+      ]
     },
     {
       "model": "Magic V3",
       "brand": "Honor",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "FCP-N49"
+      ]
     },
     {
       "model": "Magic V2",
       "brand": "Honor",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "VER-N49"
+      ]
     },
     {
       "model": "Honor 400 Pro",
       "brand": "Honor",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "DNP-NX9"
+      ]
     },
     {
       "model": "Honor 400",
       "brand": "Honor",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "DNY-NX9"
+      ]
     },
     {
       "model": "Honor 200 Pro",
       "brand": "Honor",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "ELP-NX9"
+      ]
     },
     {
       "model": "Honor 200",
       "brand": "Honor",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "ELI-NX9"
+      ]
     },
     {
       "model": "Honor 90",
       "brand": "Honor",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "REA-NX9"
+      ]
     },
     {
       "model": "X200 Pro",
       "brand": "Vivo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "V2413"
+      ]
     },
     {
       "model": "X200",
       "brand": "Vivo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "V2415"
+      ]
     },
     {
       "model": "X100 Pro",
       "brand": "Vivo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "V2309"
+      ]
     },
     {
       "model": "X90 Pro",
       "brand": "Vivo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "V2219"
+      ]
     },
     {
       "model": "V40",
       "brand": "Vivo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "V2348"
+      ]
     },
     {
       "model": "V50",
       "brand": "Vivo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "V2427",
+        "V2448",
+        "V2451"
+      ]
     },
     {
       "model": "V29",
       "brand": "Vivo",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "V2250"
+      ]
     },
     {
       "model": "Phone (3)",
       "brand": "Nothing",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "A024"
+      ]
     },
     {
       "model": "Phone (3a) Pro",
       "brand": "Nothing",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "A059P"
+      ]
     },
     {
       "model": "Phone (2)",
       "brand": "Nothing",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "A065",
+        "AIN065"
+      ]
     },
     {
       "model": "Fairphone 5",
@@ -2195,14 +2444,21 @@
       "brand": "Realme",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "RMX5054",
+        "RMX5051"
+      ]
     },
     {
       "model": "Realme GT 7",
       "brand": "Realme",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "RMX5061"
+      ]
     },
     {
       "model": "Nokia XR21",
@@ -2230,7 +2486,10 @@
       "brand": "Asus",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "ASUS_AI2501_H"
+      ]
     },
     {
       "model": "ROG Phone 9 Pro",

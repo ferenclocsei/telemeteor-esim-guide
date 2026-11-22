@@ -1,6 +1,6 @@
 # Project status — where we are
 
-_Last updated: 2026-11-19 · current release: `?v=69`_
+_Last updated: 2026-11-22 · current release: `?v=69`_
 
 A quick "pick up here" note so any new session (or teammate) is instantly in the
 picture. Full detail lives in the other `docs/` files and the git history.
@@ -31,7 +31,7 @@ Every guide flow: **before-you-start = the *#06#/EID capability check** →
 
 ## Compatibility DB (content/models/catalog.json)
 250 models, `lastVerifiedDate` shown in the faint page footer (currently
-2026-11-19). Verdicts `yes`/`region`/`no` + per-model `noteKeys`; ambiguous
+2026-11-22). Verdicts `yes`/`region`/`no` + per-model `noteKeys`; ambiguous
 same-name variants carry a `code` + `aliases` (e.g. Redmi Note 13 Pro **5G**
 `2312DRA50G` = supported vs **4G** `23117RA68G` = not). Search is
 typo/spacing-tolerant and matches model codes; no match → a "probably not
@@ -51,6 +51,17 @@ doesn't support eSIM"; EID yes → **delete-old** → still failing → support.
 roaming → apn → network → restart → support.
 
 ## Recent work (newest first)
+- Model codes batch 3a (2026-11-22, data-only): extended the paste-your-code
+  lookup beyond Samsung/Pixel/Xiaomi — 115 verified GLOBAL codes across 72
+  models: OnePlus (`CPH…`), Oppo Find/Reno (`CPH…`), Honor Magic/number
+  (`BVL-N49`…), Huawei (`ANA-NX9`…), Sony Xperia (`XQ-xx54/72`), Nothing
+  (`A024`…), Vivo (`V2…`), Asus Zenfone, Realme (`RMX…`), and the older Pixels
+  (6/5/4/3/2). Codes from KHwang9883/MobileModels global files; CN-only
+  variants excluded (EU market). 166/250 models now carry codes. **Still
+  without codes:** Motorola (31 — messy regional XT-codes, needs its own pass),
+  Nokia, TCL, Fairphone, + a few stragglers (Xiaomi 17 Ultra, Oppo Find X3,
+  Honor Magic8 Pro Air, Asus ROG 9/9 Pro, Samsung S26 FE / XCover7 Pro) — name
+  search still works for all of them. `lastVerifiedDate` → 2026-11-22; no `?v`.
 - Model codes batch 2 (2026-11-19, data-only): filled the remaining common
   Samsung gaps — 38 verified codes across 14 models: Galaxy S26 (`SM-S942B`) /
   S26+ (`SM-S947B`); Z Fold8 (`SM-F971B`), Z Fold8 Ultra (`SM-F976B`), Z Flip8
