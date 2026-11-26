@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastVerifiedDate": "2026-11-22",
+  "lastVerifiedDate": "2026-11-26",
   "sources": [
     "https://www.airalo.com/help/about-airalo/NFHQSUXFCZOM/what-devices-support-esim/D2N6OZSVVM9W",
     "https://esim.holafly.com/how-to/esim-phones/",
@@ -347,7 +347,11 @@
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-S741B",
+        "SM-S741B/DS"
+      ]
     },
     {
       "model": "Galaxy S25 FE",
@@ -739,7 +743,11 @@
       "brand": "Samsung",
       "osVariant": "android-samsung",
       "esim": "yes",
-      "noteKey": "china"
+      "noteKey": "china",
+      "aliases": [
+        "SM-G766B",
+        "SM-G766B/DS"
+      ]
     },
     {
       "model": "Galaxy S21 Ultra",
@@ -1581,7 +1589,13 @@
       "brand": "Motorola",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "XT2419-1",
+        "XT2419-2",
+        "XT2419-3",
+        "XT2419V"
+      ]
     },
     {
       "model": "Moto G Power 5G (2024)",
@@ -1934,6 +1948,10 @@
       "noteKeys": [
         "china",
         "xiaomi-storage"
+      ],
+      "aliases": [
+        "2512BPNDAG",
+        "25128PNA1G"
       ]
     },
     {
@@ -2584,14 +2602,20 @@
       "brand": "Fairphone",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "FP5"
+      ]
     },
     {
       "model": "Fairphone 4",
       "brand": "Fairphone",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "FP4"
+      ]
     },
     {
       "model": "Realme 14 Pro+",
@@ -2619,21 +2643,34 @@
       "brand": "Nokia",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "TA-1486"
+      ]
     },
     {
       "model": "Nokia X30",
       "brand": "Nokia",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "TA-1443",
+        "TA-1450"
+      ]
     },
     {
       "model": "Nokia G60 5G",
       "brand": "Nokia",
       "osVariant": "android-generic",
       "esim": "region",
-      "noteKey": "region-android"
+      "noteKey": "region-android",
+      "aliases": [
+        "TA-1475",
+        "TA-1479",
+        "TA-1481",
+        "TA-1490"
+      ]
     },
     {
       "model": "Zenfone 12 Ultra",

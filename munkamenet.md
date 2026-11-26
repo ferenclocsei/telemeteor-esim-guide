@@ -7,6 +7,39 @@
 
 ---
 
+## 2026-11-26
+
+### Feladat: modellkódok – szálkák (a 3. adag maradéka)
+Feri: „1" = a maradék szálkák kódja, megbízható forrásból, egyesével.
+
+### Elvégzett
+- **[LEZÁRVA] +19 ellenőrzött kód / 9 modell:**
+  - Samsung **S26 FE** `SM-S741B`, **XCover7 Pro** `SM-G766B` (+ `/DS`) —
+    samsung_global_en.md + GSMchoice/Samsung UK.
+  - Fairphone **5** `FP5`, **4** `FP4` — Fairphone support/EU energy label +
+    LineageOS (a literális modellszám).
+  - Nokia **XR21** `TA-1486`, **X30** `TA-1443`/`TA-1450`, **G60 5G**
+    `TA-1475/1479/1481/1490` — HMD Declaration of Conformity + Wikipedia + DeviceAtlas.
+  - Xiaomi **17 Ultra** `2512BPNDAG` (+ `25128PNA1G`) — GSMArena/FCC/IMEI (globál „G").
+  - Motorola **Moto G Stylus 5G** `XT2419-1/-2/-3/V` — ARYKTECH (2024-es variáns).
+- `lastVerifiedDate` → 2026-11-26. **Lefedettség: 204/250 modell.**
+- Ellenőrzés: minden kód 1 találat/modell; diff csak `aliases` + dátum. ✔
+
+### Végleg kihagyva (nem ellenőrizhető megbízhatóan / nincs értelmes kód)
+- **Motorola Razr (2025)** base – a forrás nem adja a nevet.
+- **Oppo Find X3** – globálisan nem volt vanilla változat (csak Pro/Neo/Lite).
+- **Honor Magic8 Pro Air** – túl új, nincs megerősített kód.
+- **Asus ROG Phone 9 / 9 Pro** – megosztott, nem megkülönböztethető `AI2501` alap.
+- **TCL 50 5G / 50 Pro NxtPaper / 60 XE NxtPaper** – a talált kód (T702D) más modell.
+- **Oppo „A-series / Lite (most)"** – nem egyetlen modell, hanem kategória (esim=no).
+- Mind működik **név szerint**; kód akkor kerül be, ha valós ügyfél jelzi.
+
+### Következő
+- A kód-feladat gyakorlatilag lezárva (204/250, a maradék niche/nem azonosítható).
+- Hátra: a **support-projekt** integráció (`telemeteor-support`) – elnapolva.
+
+---
+
 ## 2026-11-22
 
 ### Feladat: modellkódok – 3. adag (más márkák)

@@ -1,6 +1,6 @@
 # Project status — where we are
 
-_Last updated: 2026-11-22 · current release: `?v=69`_
+_Last updated: 2026-11-26 · current release: `?v=69`_
 
 A quick "pick up here" note so any new session (or teammate) is instantly in the
 picture. Full detail lives in the other `docs/` files and the git history.
@@ -31,7 +31,7 @@ Every guide flow: **before-you-start = the *#06#/EID capability check** →
 
 ## Compatibility DB (content/models/catalog.json)
 250 models, `lastVerifiedDate` shown in the faint page footer (currently
-2026-11-22). Verdicts `yes`/`region`/`no` + per-model `noteKeys`; ambiguous
+2026-11-26). Verdicts `yes`/`region`/`no` + per-model `noteKeys`; ambiguous
 same-name variants carry a `code` + `aliases` (e.g. Redmi Note 13 Pro **5G**
 `2312DRA50G` = supported vs **4G** `23117RA68G` = not). Search is
 typo/spacing-tolerant and matches model codes; no match → a "probably not
@@ -51,6 +51,15 @@ doesn't support eSIM"; EID yes → **delete-old** → still failing → support.
 roaming → apn → network → restart → support.
 
 ## Recent work (newest first)
+- Model codes batch 3c — stragglers (2026-11-26, data-only): 19 verified codes
+  across 9 models that needed one-by-one sourcing — Samsung S26 FE (`SM-S741B`)
+  & XCover7 Pro (`SM-G766B`), Fairphone 5/4 (`FP5`/`FP4`), Nokia XR21/X30/G60 5G
+  (`TA-…`), Xiaomi 17 Ultra (`2512BPNDAG`), Moto G Stylus 5G (`XT2419-…`).
+  **204/250 models now carry codes.** Genuinely-unresolved leftovers (name
+  search still works; add on a real customer report): Motorola Razr (2025),
+  Oppo Find X3 (no global vanilla variant), Honor Magic8 Pro Air (too new),
+  Asus ROG 9/9 Pro (shared ambiguous AI2501 base), TCL 50/50 Pro/60 XE NxtPaper
+  (couldn't match the exact model number), and the "Oppo A-series/Lite" catch-all.
 - Model codes batch 3b — Motorola (2026-11-22, data-only): 96 verified XT
   codes across 29 Motorola models (Razr, Edge, ThinkPhone, Moto G), stored as
   the full regional hyphen-suffix variants (e.g. `XT2507-1` = Edge 60 Pro,
