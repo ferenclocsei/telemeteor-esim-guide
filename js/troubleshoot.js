@@ -27,17 +27,50 @@ const Troubleshoot = (() => {
   };
   const EN_DELIVERY = { link: "Quick Link", qr: "QR code", manual: "Manual entry" };
 
+  let loadError = false;
+  const FALLBACK_SUPPORT = "support@telemeteor.com";
+
   async function load() {
     if (flow) return;
-    const res = await fetch("content/structure/troubleshoot.json", { cache: "no-cache" });
-    flow = await res.json();
-    flow.nodes.forEach((n) => {
-      nodesById[n.id] = n;
-    });
+    try {
+      const res = await fetch("content/structure/troubleshoot.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      flow = await res.json();
+      flow.nodes.forEach((n) => {
+        nodesById[n.id] = n;
+      });
+      loadError = false;
+    } catch (err) {
+      // A missing or broken troubleshooter file must never leave a blank screen.
+      console.error("Troubleshooter failed to load:", err);
+      loadError = true;
+    }
+  }
+
+  function renderLoadError() {
+    if (!cardEl) return;
+    cardEl.innerHTML = "";
+    const icon = document.createElement("div");
+    icon.className = "ts-card__icon ts-card__icon--warn";
+    icon.innerHTML = Icons.get("warn");
+    cardEl.appendChild(icon);
+    const p = document.createElement("p");
+    p.className = "ts-card__body";
+    p.textContent = I18n.t("ui.ts.load-error");
+    cardEl.appendChild(p);
+    const actions = document.createElement("div");
+    actions.className = "ts-card__actions";
+    const mail = `mailto:${(flow && flow.supportEmail) || FALLBACK_SUPPORT}`;
+    actions.appendChild(button(I18n.t("ui.ts.email-cta"), "ts-btn--primary", null, true, mail, "email"));
+    cardEl.appendChild(actions);
   }
 
   function start() {
     trail = [];
+    if (loadError || !flow) {
+      renderLoadError();
+      return;
+    }
     render(flow.start);
   }
 

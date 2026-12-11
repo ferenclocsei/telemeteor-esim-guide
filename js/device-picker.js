@@ -118,7 +118,10 @@ const DevicePicker = (() => {
     if (initial) current = initial;
 
     renderOsButtons();
-    searchInputEl.addEventListener("input", (e) => renderSearchResults(e.target.value));
+    // Use the `oninput` property (not addEventListener) so re-initialising the
+    // picker — e.g. on every language switch — overwrites the handler instead of
+    // stacking a new listener on the persistent search input each time.
+    searchInputEl.oninput = (e) => renderSearchResults(e.target.value);
   }
 
   return {

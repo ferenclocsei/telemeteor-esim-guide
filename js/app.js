@@ -7,12 +7,23 @@
   // "compat" and "troubleshoot" sit outside the wizard flow (no breadcrumb chip).
   const PANEL_IDS = ["device", "iosversion", "delivery", "guide", "compat", "troubleshoot"];
 
+  // Only ever accept known-good values for the URL params / stored prefs, so a
+  // hand-edited or stale value (e.g. ?os=banana) can never reach ContentLoader
+  // and leave a blank guide or a failed fetch. Unknown -> safe fallback.
+  const ALLOWED_PARAMS = {
+    os: ["ios", "android-samsung", "android-pixel", "android-xiaomi", "android-generic"],
+    delivery: ["link", "qr", "manual"],
+    iosv: ["modern", "legacy"],
+  };
+
   function readParam(name, storageKey, fallback) {
     const url = new URL(window.location.href);
+    const allowed = ALLOWED_PARAMS[name];
+    const ok = (v) => v != null && (!allowed || allowed.includes(v));
     const fromUrl = url.searchParams.get(name);
-    if (fromUrl) return fromUrl;
+    if (ok(fromUrl)) return fromUrl;
     const stored = window.localStorage.getItem(storageKey);
-    if (stored) return stored;
+    if (ok(stored)) return stored;
     return fallback;
   }
 
@@ -42,6 +53,10 @@
   });
 
   let currentPanel = "device";
+  // Whether the last language load pulled any *UI* string from the English
+  // fallback (applyStaticText covers the static [data-i18n] elements). ORed with
+  // the per-guide step fallback so the "showing English" notice covers both.
+  let uiFallbackSeen = false;
 
   function isIosSelected() {
     return typeof DevicePicker !== "undefined" && DevicePicker.current === "ios";
@@ -150,6 +165,7 @@
   // <html data-esim-lang>. See docs/INTEGRATION.md.
   const initialLang = I18n.resolveInitialLang();
   await I18n.load(initialLang);
+  uiFallbackSeen = I18n.consumeFallbackFlag();
   langSelectEl.value = I18n.currentLang;
   document.documentElement.classList.add("i18n-ready");
   renderDbNote();
@@ -212,18 +228,33 @@
 
   async function updateContent() {
     const osVariant = DevicePicker.current;
-    const deliveryMethod = DeliveryPicker.current;
     const iosVersionTier = IosVersionPicker.current;
+    const isIos = osVariant === "ios";
+    IosVersionPicker.setVisible(isIos);
+    // Apply link availability BEFORE reading the delivery method, and without
+    // auto-advancing (see DeliveryPicker.setLinkAvailable). Then read the
+    // *effective* method, so a legacy-iOS visitor who had Quick Link selected
+    // loads the QR steps instead of empty Quick-Link steps.
+    DeliveryPicker.setLinkAvailable(!isIos || iosVersionTier === "modern");
+    const deliveryMethod = DeliveryPicker.current;
     persistParam("os", "esim-guide-os", osVariant);
     persistParam("delivery", "esim-guide-delivery", deliveryMethod);
     persistParam("iosv", "esim-guide-iosv", iosVersionTier);
 
-    const isIos = osVariant === "ios";
-    IosVersionPicker.setVisible(isIos);
-    DeliveryPicker.setLinkAvailable(!isIos || iosVersionTier === "modern");
-
-    const content = await ContentLoader.load(osVariant, deliveryMethod, iosVersionTier);
-    fallbackNoticeEl.hidden = !content.usedFallback;
+    let content;
+    try {
+      content = await ContentLoader.load(osVariant, deliveryMethod, iosVersionTier);
+    } catch (err) {
+      // A missing/broken structure file must never leave a blank guide.
+      console.error("Guide content failed to load:", err);
+      if (osVariant !== DEFAULT_OS) {
+        DevicePicker.setCurrent(DEFAULT_OS);
+        return updateContent();
+      }
+      fallbackNoticeEl.hidden = true;
+      return;
+    }
+    fallbackNoticeEl.hidden = !(content.usedFallback || uiFallbackSeen);
     if (content.lastVerifiedDate) {
       guideVerifiedEl.hidden = false;
       guideVerifiedEl.textContent = I18n.t("ui.guide.verified", {
@@ -276,6 +307,7 @@
   // host-site hand-off below).
   async function applyLanguage(lang) {
     await I18n.load(lang);
+    uiFallbackSeen = I18n.consumeFallbackFlag();
     langSelectEl.value = I18n.currentLang;
     DeliveryPicker.init(document.getElementById("delivery-options"), onDeliverySelected, DeliveryPicker.current);
     DevicePicker.init(document.getElementById("os-options"), onDeviceSelected, DevicePicker.current, onModelPick, onModelNoMatch);
@@ -328,7 +360,15 @@
   async function applyDetection() {
     if (!detected || !detected.confident) return;
     // Re-init pickers with detected values (sets state without auto-advancing).
-    DevicePicker.init(document.getElementById("os-options"), onDeviceSelected, detected.osVariant);
+    // Pass the model-search callbacks too, so searching a model still shows the
+    // compatibility verdict after the user accepts auto-detection.
+    DevicePicker.init(
+      document.getElementById("os-options"),
+      onDeviceSelected,
+      detected.osVariant,
+      onModelPick,
+      onModelNoMatch
+    );
     detectBannerEl.hidden = true;
     if (detected.osVariant === "ios") {
       // iOS never reveals a trustworthy version, so we pre-select the likely

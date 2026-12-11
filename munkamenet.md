@@ -7,6 +7,78 @@
 
 ---
 
+## 2026-12-11
+
+### Feladat: teljes audit + javítás (nagy brief), egy menetben
+Feri döntései: §11 (repo-láthatóság/hosting) és backend **napolva**; teszt-tooling
+a meglévő harness bővítése; most egyben megy, de a fázisos rend a jövőre marad.
+
+### Fázis 1 – kritikus JS-hibák (mind LEZÁRVA, böngészőben tesztelve)
+- Listener-halmozódás: `device-picker.js` `.oninput` (nem addEventListener) → 6
+  nyelvváltás után is **1** keresőhívás/input (mérve).
+- URL-param allowlist (`app.js` `readParam`): `?os=banana` → `ios/qr/modern`, az
+  URL is tisztára íródik, nincs üres útmutató (tesztelve).
+- Delivery auto-továbblépés megszüntetve (`delivery-picker.js` `setLinkAvailable`
+  nem hív `onSelect`-et; `app.js` `updateContent` a hatékony módot setLinkAvailable
+  UTÁN olvassa) → legacy-re váltva a delivery panelen marad (tesztelve).
+- `applyDetection` átadja `onModelPick`/`onModelNoMatch`-et.
+- `updateContent` load-hiba fallback (rossz OS → default, nincs blank).
+- Fallback-jelzés a statikus UI-stringekre is kiterjed (`uiFallbackSeen`).
+
+### Fázis 2 – tartalom (LEZÁRVA)
+- **iOS manuális APN eltávolítva**: SVG-ből a mező + tap-point, `ios.json` tap-point,
+  4 nyelvű body (az APN-mondat nélkül); screenshot igazolja (2 mező). APN-t a
+  hibaelhárító `ts/apn.svg` kezeli külön, ha kell.
+- **Roaming időzítés-figyelmeztetés** (a megadott HU + en/sr/hr) az 5 OS roaming
+  lépésénél; mobil screenshot: teljesen megjelenik, „Következő" látszik.
+- **Ismeretlen készülék** semleges cím + „nincs a listán ≠ nem támogatott" +
+  EID≠régiós/szolgáltatói garancia (4 nyelv).
+- **Forrás-őszinteség**: `compat.disclaimer` és `guide.verified` már nem „csak
+  hivatalos gyártói", hanem gyártói+szolgáltatói+közösségi / hivatalos+megbízható.
+- **us-samsung** jegyzet nem kategorikus (US S21/Note20 kapott eSIM-et firmware-rel);
+  **státusz nem változott** (marad region).
+- **iOS QR hosszú-nyomás**: mely appokban működik (Mail/Fotók/Safari) + Kamera-fallback.
+- §2.6 profil-törlés: a meglévő figyelmeztetések már biztonságosan kommunikálnak
+  (csak biztosat, aktívat ne) — a §13 „ne zsúfolj" elve miatt nem bővítettem.
+
+### Fázis 3/8 – hibaelhárító (LEZÁRVA)
+- Gráf-integritás ellenőrizve (data-audit): nincs lógó hivatkozás/zsákutca/
+  elérhetetlen; minden kérdés yes/no, minden fix solved/notsolved.
+- **`troubleshoot.js` load-hibakezelés** hozzáadva (törött/hiányzó JSON →
+  használható üzenet + support gomb, nem üres képernyő) + `ui.ts.load-error` (4 nyelv).
+- Support-levél tartalmazza a készülék(család)ot és a hibaelhárítási lépéseket.
+
+### Fázis 5 – tesztek (LEZÁRVA)
+- Playwright nincs beállítva → **`tools/data-audit.py`** (logikai teszt): 4-nyelv
+  paritás, placeholder-egyezés, katalógus kód-feloldás, hibaelhárító-gráf,
+  struktúra↔string + SVG data-key lefedettség. CI-barát (exit≠0 hibánál). **Zöld.**
+
+### Módosított fájlok
+- `js/app.js`, `js/device-picker.js`, `js/delivery-picker.js`, `js/troubleshoot.js`,
+  `index.html` (?v=70), `assets/illustrations/ios/step-enter-manually.svg`,
+  `content/structure/ios.json`, `content/strings/{hu,en,sr,hr}.json`,
+  **új:** `tools/data-audit.py`, `docs/STATUS.md`, `munkamenet.md`.
+
+### Ellenőrzések + eredmény
+- flow-audit hu/en/sr/hr = **0** (többször); `data-audit.py` = **pass**;
+  `node --check` minden JS = OK; böngésző-funkció: param-validálás, no-auto-advance,
+  1 listener, APN-mentes manuális képernyő, roaming-figyelmeztetés mobilon,
+  ismeretlen semleges cím. Paritás: ui 97 / steps 275.
+
+### Napolva / nem ebben a menetben
+- **§11 biztonság** (repo priváttá, hosting, history titok-szken, backend) — Feri
+  elnapolta. Megjegyzés: a privát repo úgysem rejti el a kiszolgált frontendet.
+- §9 Android Quick Link modellenkénti feltételessége + Samsung dual-SIM árnyalás:
+  jelenleg a Quick Link kártya „Android 10+"-t jelez; modellenkénti képesség-DB
+  nélkül nem teszek kategorikus állítást — a QR/manuális mindig elérhető alternatíva.
+- UX/a11y (§13): a változott képernyőket ellenőriztem; teljes a11y-körüljárás és
+  **valós eszközös teszt** külön kör (lásd jelentés).
+
+### Következő
+- Igény szerint: §9 finomhangolás, teljes a11y-audit, és a §11 ha Feri előveszi.
+
+---
+
 ## 2026-11-26
 
 ### Feladat: modellkódok – szálkák (a 3. adag maradéka)

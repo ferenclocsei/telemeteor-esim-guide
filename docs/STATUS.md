@@ -1,6 +1,6 @@
 # Project status — where we are
 
-_Last updated: 2026-11-26 · current release: `?v=69`_
+_Last updated: 2026-12-11 · current release: `?v=70`_
 
 A quick "pick up here" note so any new session (or teammate) is instantly in the
 picture. Full detail lives in the other `docs/` files and the git history.
@@ -51,6 +51,29 @@ doesn't support eSIM"; EID yes → **delete-old** → still failing → support.
 roaming → apn → network → restart → support.
 
 ## Recent work (newest first)
+- Audit + fixes pass (2026-12-11, `?v=70`): **JS bugs** — DevicePicker no longer
+  stacks the search listener on every language switch (`.oninput`); URL params
+  `os/delivery/iosv` are validated against an allowlist (bad value → safe default,
+  no blank guide); `DeliveryPicker.setLinkAvailable` no longer auto-advances into
+  the guide (legacy-iOS + Quick-Link race fixed); `applyDetection` keeps the
+  model-search callbacks; `updateContent` reads the effective delivery method
+  after availability and has a load-failure fallback; the fallback notice now also
+  covers static UI strings; **troubleshoot.js** gained load-error handling (broken
+  JSON → usable message, not a blank screen). **Content** — removed the APN field
+  (+ tap point) from the iOS manual-entry step/SVG (APN isn't part of a standard
+  iOS eSIM profile); added the roaming activation-timing warning before the
+  data-roaming step (5 OS, 4 langs); neutralised the unknown-device verdict
+  ("We couldn't find this model…" + EID≠regional/carrier guarantee); made the
+  source wording honest (manufacturer + provider + community, not "official
+  manufacturer only") on both the compat disclaimer and the guide-verified line;
+  softened the categorical US-Samsung note (S20/S21/Note20 US got eSIM via later
+  firmware); clarified which apps the iOS QR long-press works in + Camera
+  fallback. **Tests** — new `tools/data-audit.py` (string parity, placeholders,
+  catalog code-resolution, troubleshoot-graph integrity, structure/SVG coverage;
+  CI-friendly). All verified: flow-audit hu/en/sr/hr = 0, data-audit pass,
+  browser functional checks (param validation, no auto-advance, single listener,
+  APN-free manual screen, roaming warning on mobile). **Security §11 deferred**
+  by the owner (repo stays public; no backend). No compatibility *status* changed.
 - Model codes batch 3c — stragglers (2026-11-26, data-only): 19 verified codes
   across 9 models that needed one-by-one sourcing — Samsung S26 FE (`SM-S741B`)
   & XCover7 Pro (`SM-G766B`), Fairphone 5/4 (`FP5`/`FP4`), Nokia XR21/X30/G60 5G

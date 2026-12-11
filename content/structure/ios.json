@@ -167,7 +167,7 @@
       ],
       "titleKey": "ios.add-esim-prompt.title",
       "bodyKey": "ios.add-esim-prompt.body",
-      "warningKey": null
+      "warningKey": "ios.add-esim-prompt.warning"
     },
     {
       "id": "open-camera-qr",
@@ -344,15 +344,6 @@
           "shape": "rect",
           "radius": 8,
           "labelKey": "ios.enter-manually.tap.code",
-          "w": 90.7,
-          "h": 9.6
-        },
-        {
-          "x": 50.0,
-          "y": 63.2,
-          "shape": "rect",
-          "radius": 8,
-          "labelKey": "ios.enter-manually.tap.apn",
           "w": 90.7,
           "h": 9.6
         }

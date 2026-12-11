@@ -10,10 +10,6 @@
   <rect x="20" y="288" width="260" height="52" rx="14" fill="#f4f6fa"/>
   <rect x="40" y="306" width="140" height="10" rx="5" fill="#182746"/>
 
-  <text data-key="screen.enter-manually.apn-label" x="24" y="364" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11" fill="#5b6b8c">APN (ACCESS POINT NAME)</text>
-  <rect x="20" y="372" width="260" height="52" rx="14" fill="#f4f6fa"/>
-  <rect x="40" y="390" width="80" height="10" rx="5" fill="#182746"/>
-
-  <rect x="30" y="450" width="240" height="50" rx="25" fill="#007aff"/>
-  <text data-key="screen.enter-manually.next" data-maxw="224" x="150" y="482" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Next</text>
+  <rect x="30" y="392" width="240" height="50" rx="25" fill="#007aff"/>
+  <text data-key="screen.enter-manually.next" data-maxw="224" x="150" y="424" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Next</text>
 </svg>

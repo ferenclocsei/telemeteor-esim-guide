@@ -51,11 +51,12 @@ const DeliveryPicker = (() => {
 
   function setLinkAvailable(available) {
     linkAvailable = available;
-    if (!available && current === "link") {
-      select("qr");
-    } else {
-      render();
-    }
+    // If Quick Link just became unavailable (e.g. legacy iOS), fall back to QR
+    // as the *state* only — re-render, but never fire onSelect here. Firing it
+    // would behave as if the user chose QR and auto-advance into the guide
+    // (and re-enter updateContent). The caller re-reads current after this.
+    if (!available && current === "link") current = "qr";
+    render();
   }
 
   function init(container, changeCallback, initial) {
